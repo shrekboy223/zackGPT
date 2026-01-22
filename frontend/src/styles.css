@@ -1,0 +1,33 @@
+@import "highlight.js/styles/github-dark.css";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0b0d12;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2b2f45;
+  border-radius: 999px;
+}
+
+.message-bubble code {
+  @apply bg-[#1b1f30] text-[#f9f7ff] px-1 py-0.5 rounded;
+}
+
+.message-bubble pre {
+  @apply bg-[#111521] rounded-xl p-4 overflow-auto;
+}
